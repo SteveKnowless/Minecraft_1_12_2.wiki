@@ -13,9 +13,6 @@
 		Port:25565
         Lostcities general.cfg
 		deafaultProfile=chisel
-        Corpsecomplex corpsecomplex.cfg [a link](https://github.com/SteveKnowless/MinecraftCity_1_12_2/blob/master/config/corpsecomplex.cfg)
-		enable inventory module = ture
-		enable soulbinding enchantment = ture
 
         Server Commands
 /scoreboard objectives add Deaths deathCount
