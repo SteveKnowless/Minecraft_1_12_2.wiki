@@ -2,106 +2,103 @@
 | ------------- |-------------:|
 | [Minecraft](https://minecraft.net/en/) | Main Game |
 | [Forge](http://files.minecraftforge.net/) | Mod Framework |
-| [BetterBedrockGen](https://www.curseforge.com/minecraft/mc-mods/betterbedrockgen) | Single Bedrock Layer |
-| [BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft) | Storage / Furniture |
-| [Brandon's Core](https://www.curseforge.com/minecraft/mc-mods/brandons-core) | Draconic Evolution Dependency|
-| [Chest Transporter](https://www.curseforge.com/minecraft/mc-mods/chest-transporter) | Moves Chests |
-| [Chicken Chunks](https://www.curseforge.com/minecraft/mc-mods/chicken-chunks-1-8) | Chunk Loader |
-| [Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel) | Decorative Blocks |
-| [CodeChicken Lib](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8)| Chicken Chunks Dependency |
-| [CoFH Core](https://www.curseforge.com/minecraft/mc-mods/cofhcore) | Thermal Expansion Dependency |
-| [CoFH World](https://www.curseforge.com/minecraft/mc-mods/cofh-world) | Thermal Expansion Ore Generator |
+| [Aether Legacy](https://www.curseforge.com/minecraft/mc-mods/aether-legacy) | Cloud World |
+| [Akashic Tome](https://www.curseforge.com/minecraft/mc-mods/akashic-tome) | One Book for all books |
+| [Animania](https://www.curseforge.com/minecraft/mc-mods/animania) | Extra Animals |
+| [AppleSkin](https://www.curseforge.com/minecraft/mc-mods/appleskin) | Shows Hunger HUD |
+| [Aroma1997Core](https://www.curseforge.com/minecraft/mc-mods/aroma1997core) | Aroma1997s Dimensional World Dependency |
+| [Aroma1997s Dimensional World](https://www.curseforge.com/minecraft/mc-mods/aroma1997s-dimensional-world) | Mining World |
+| [AutoRegLib](https://www.curseforge.com/minecraft/mc-mods/autoreglib) | Akashic Tome, Quark Dependency |
+| [Baubles](https://www.curseforge.com/minecraft/mc-mods/baubles) | Inventory |
+| [Better Builder's Wands](https://www.curseforge.com/minecraft/mc-mods/better-builders-wands) | Build faster |
+| [BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft) | Storage and Organization |
+| [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) | Lots of Biomes |
+| [Brandon's Core](https://www.curseforge.com/minecraft/mc-mods/brandons-core) | Draconic Evolution Dependency |
+| [Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon) | Storage Drawers Dependency |
+| [Chest Transporter](https://www.curseforge.com/minecraft/mc-mods/chest-transporter) | Moves Chests and Spawners |
+| [Chicken Chunks 1.8.+](https://www.curseforge.com/minecraft/mc-mods/chicken-chunks-1-8) | Chunk Loader |
+| [Chisel](https://www.curseforge.com/minecraft/mc-mods/chisel) | Decroative Blocks |
+| [CodeChicken Lib 1.8.+](https://www.curseforge.com/minecraft/mc-mods/codechicken-lib-1-8) | Chicken Chunks Dependency |
+| [CoFH Core](https://www.curseforge.com/minecraft/mc-mods/cofhcore) | Thermal Dependency |
+| [CoFH World](https://www.curseforge.com/minecraft/mc-mods/cofh-world) | World Generator |
+| [Comforts](https://www.curseforge.com/minecraft/mc-mods/comforts) | Sleeping Bags |
+| [Compact Machines](https://www.curseforge.com/minecraft/mc-mods/compact-machines) | Other Dimensions |
 | [ConnectedTexturesMod](https://www.curseforge.com/minecraft/mc-mods/ctm) | Chisel Dependency |
-| [CraftingNetherStar](https://www.curseforge.com/minecraft/mc-mods/craftingnetherstar) | NetherStar Recipe |
-| [aether_legacy-1.12.2-v2.0](http://link) | Description |
-| [AkashicTome-1.2-10](http://link) | Description |
-| [AppleSkin-mc1.12-1.0.9](http://link) | Description |
-| [AutoRegLib-1.3-15](http://link) | Description |
-| [BetterBedrockGenerator-1.12-6.1.1](http://link) | Description |
-| [BiblioCraft[v2.4.3][MC1.12.0]](http://link) | Description |
-| [BiomesOPlenty-1.12.2-7.0.1.2302-universal](http://link) | Description |
-| [Bloodmoon-MC1.12.2-1.5.2](http://link) | Description |
-| [BrandonsCore-1.12-2.3.7.140-universal](http://link) | Description |
-| [Chameleon-1.12-4.1.3](http://link) | Description |
-| [ChestTransporter-1.12.2-2.8.8](http://link) | Description |
-| [ChickenChunks-1.12.2-2.4.1.71-universal](http://link) | Description |
-| [Chisel-MC1.12-0.1.1.26](http://link) | Description |
-| [CodeChickenLib-1.12.2-3.1.5.331-universal](http://link) | Description |
-| [CoFHCore-1.12.2-4.3.10.5-universal](http://link) | Description |
-| [CoFHWorld-1.12.2-1.1.1.12-universal](http://link) | Description |
-| [comforts-1.12.2-1.1.0.1](http://link) | Description |
-| [corpsecomplex-1.12.2-1.0.2.1](http://link) | Description |
-| [craftableglowstone-1.12.2](http://link) | Description |
-| [CraftingNetherStar 1.12.1 -1.1](http://link) | Description |
-| [Creeping Nether-2.0](http://link) | Description |
-| [CTM-MC1.12-0.2.3.12](http://link) | Description |
-| [Draconic-Evolution-1.12-2.3.8.279-universal](http://link) | Description |
-| [ElevatorMod-1.12.2-1.3.5](http://link) | Description |
-| [End Ores-1.12.2-r1](http://link) | Description |
-| [Ender Ore-1.12.2-b1](http://link) | Description |
-| [EnderStorage-1.12.2-2.4.2.126-universal](http://link) | Description |
-| [fluxnetworks-1.12.2-3.0.2](http://link) | Description |
-| [Forgelin-1.6.0](http://link) | Description |
-| [gravestone-1.10.0](http://link) | Description |
-| [HammerCore-1.12.2-1.9.6.3](http://link) | Description |
-| [Hats-1.12.2-7.0.2](http://link) | Description |
-| [HatStand-1.12.2-7.0.1](http://link) | Description |
-| [iChunUtil-1.12.2-7.1.4](http://link) | Description |
-| [IGI-RFTools-1.2](http://link) | Description |
-| [industrialforegoing-1.12.2-1.7.0-114](http://link) | Description |
-| [InGameInfoXML-1.12.2-2.8.2.94-universal](http://link) | Description |
-| [IntegrationForegoing-1.12-1.4](http://link) | Description |
-| [InventoryTweaks-1.63](http://link) | Description |
-| [IronBackpacks-1.12.2-3.0.5-6](http://link) | Description |
-| [ironchest-1.12.2-7.0.34.820](http://link) | Description |
-| [jei_1.12.2-4.8.5.147](http://link) | Description |
-| [journeymap-1.12.2-5.5.2](http://link) | Description |
-| [justenoughbuttons-1.12.2-1.2.2-5](http://link) | Description |
-| [JustEnoughResources-1.12.2-0.8.5.27](http://link) | Description |
-| [lostcities-1.12-1.0.2](http://link) | Description |
-| [lostsouls-1.12-1.1.2](http://link) | Description |
-| [LunatriusCore-1.12.2-1.2.0.42-universal](http://link) | Description |
-| [malisisblocks-1.12.2-6.0.3](http://link) | Description |
-| [malisiscore-1.12.2-6.3.2](http://link) | Description |
-| [malisisdoors-1.12.2-7.2.4](http://link) | Description |
-| [Mantle-1.12-1.3.1.21](http://link) | Description |
-| [mcjtylib-1.12-2.6.3](http://link) | Description |
-| [moreoverlays-1.13-mc1.12.1](http://link) | Description |
-| [Morph-o-Tool-1.2-16](http://link) | Description |
-| [naturalnetherportals-1.2.0-mc1.12.x](http://link) | Description |
-| [Neat 1.4-15](http://link) | Description |
-| [NetherEx-1.12-2.1.14.15](http://link) | Description |
-| [NetherPortalFix_1.12.1-5.3.13](http://link) | Description |
-| [primitivemobs-1.1.5c_beta](http://link) | Description |
-| [Quark-r1.4-122](http://link) | Description |
-| [RebornCore-1.12.2-3.6.5.197-universal](http://link) | Description |
-| [RebornStorage-1.12.2-3.0.3.36](http://link) | Description |
-| [RedstoneArsenal-1.12.2-2.3.10.4-universal](http://link) | Description |
-| [RedstoneFlux-1.12-2.0.1.2-universal](http://link) | Description |
-| [refinedstorage-1.5.31](http://link) | Description |
-| [rftools-1.12-7.26](http://link) | Description |
-| [rftoolsdim-1.12-5.51](http://link) | Description |
-| [RoguelikeDungeons-1.12.2-1.8.0](http://link) | Description |
-| [ScalingHealth-1.12-1.3.5-82](http://link) | Description |
-| [SilentLib-1.12-2.2.16-97](http://link) | Description |
-| [SimplyJetpacks2-1.12.2-2.2.1.20](http://link) | Description |
-| [Skillable-beta-10](http://link) | Description |
-| [SolarFluxReborn_1.12.2-3.42r](http://link) | Description |
-| [sonarcore-1.12.2-5.0.4](http://link) | Description |
-| [StevesCarts-1.12.2-2.4.16.81](http://link) | Description |
-| [StorageDrawers-1.12.2-5.3.4](http://link) | Description |
-| [TConstruct-1.12.2-2.9.0.55](http://link) | Description |
-| [tesla-core-lib-1.12-1.0.12](http://link) | Description |
-| [theoneprobe-1.12-1.4.19](http://link) | Description |
-| [ThermalCultivation-1.12.2-0.1.5.3-universal](http://link) | Description |
-| [ThermalDynamics-1.12.2-2.3.10.4-universal](http://link) | Description |
-| [ThermalExpansion-1.12.2-5.3.10.15-universal](http://link) | Description |
-| [ThermalFoundation-1.12.2-2.3.10.6-universal](http://link) | Description |
-| [TinkerToolLeveling-1.12-1.0.3](http://link) | Description |
-| [topaddons-1.12.2-1.3.0](http://link) | Description |
-| [TreeChopper-1.12.2-1.2.4](http://link) | Description |
-| [xnet-1.12-1.6.7](http://link) | Description |
-| [yoyos_1.12.2-1.2.0.18](http://link) | Description |
-
+| [Construct's Armory](https://www.curseforge.com/minecraft/mc-mods/constructs-armory) | Tinkers Armor |
+| [CoroUtil](https://www.curseforge.com/minecraft/mc-mods/coroutil) | Zombie Awareness Dependency |
+| [CraftingNetherStar](https://www.curseforge.com/minecraft/mc-mods/craftingnetherstar) | Craft Netherstar |
+| [CraftStudio API](https://www.curseforge.com/minecraft/mc-mods/craftstudio-api) | Animania Dependency |
+| [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) | Change Recipes |
+| [Draconic Evolution](https://www.curseforge.com/minecraft/mc-mods/draconic-evolution) | End Game Items |
+| [Ender Ore](https://www.curseforge.com/minecraft/mc-mods/ender-ore) | Ore for Ender Pearls |
+| [GraveStone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) | Gravestone |
+| [Hammer Core](https://www.curseforge.com/minecraft/mc-mods/hammer-core) | Solar Flux Rebor Dependency |
+| [Hats](https://www.curseforge.com/minecraft/mc-mods/hats) | Hats |
+| [iChunUtil](https://www.curseforge.com/minecraft/mc-mods/ichunutil) | Hats Dependency |
+| [Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing) | Machines |
+| [InGame Info XML](https://www.curseforge.com/minecraft/mc-mods/ingame-info-xml) | Info In Game |
+| [Integration Foregoing](https://www.curseforge.com/minecraft/mc-mods/integration-foregoing) | Industrial Foregoing Addon |
+| [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks) | Inventory Tweaks |
+| [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) | Mini Map |
+| [Just Enough Buttons](https://www.curseforge.com/minecraft/mc-mods/just-enough-buttons) | JEI Buttons |
+| [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) | Recipe Viewer |
+| [LootTweaker](https://www.curseforge.com/minecraft/mc-mods/loottweaker) | Change Loot Drops |
+| [Lost Souls](https://www.curseforge.com/minecraft/mc-mods/lost-souls) | Haunted Buildings |
+| [LunatriusCore](https://www.curseforge.com/minecraft/mc-mods/lunatriuscore) | InGame Info XML Dependency |
+| [MalisisBlocks](https://www.curseforge.com/minecraft/mc-mods/malisisblocks) | Mix Blocks |
+| [MalisisCore](https://www.curseforge.com/minecraft/mc-mods/malisiscore) | Malisis Dependency |
+| [MalisisDoors](https://www.curseforge.com/minecraft/mc-mods/malisisdoors) | Decorative Doors |
+| [Mantle](https://www.curseforge.com/minecraft/mc-mods/mantle) | Tinkers Dependency |
+| [McJtyLib](https://www.curseforge.com/minecraft/mc-mods/mcjtylib) | RFTools Dependency |
+| [MineTweaker RecipeMaker](https://www.curseforge.com/minecraft/mc-mods/minetweaker-recipemaker) | Recipe Changer |
+| [ModTweaker](https://www.curseforge.com/minecraft/mc-mods/modtweaker) | Mod Recipe Changer |
+| [More Overlays](https://www.curseforge.com/minecraft/mc-mods/more-overlays) | Light Levels |
+| [Mouse Tweaks](https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks) | Mouse Tweaks |
+| [MTLib](https://www.curseforge.com/minecraft/mc-mods/mtlib) | Mod Tweak Dependency |
+| [Neat](https://www.curseforge.com/minecraft/mc-mods/neat) | Mob Health Bars |
+| [Netherending Ores](https://www.curseforge.com/minecraft/mc-mods/netherending-ores) | Nether and End Ores |
+| [NetherEx](https://www.curseforge.com/minecraft/mc-mods/netherex) | Nether Mobs |
+| [NetherPortalFix](https://www.curseforge.com/minecraft/mc-mods/netherportalfix) | Nether Portals Correct Location |
+| [OMLib](https://www.curseforge.com/minecraft/mc-mods/omlib) | OpenModularTurrets Dependency |
+| [OpenBlocks Elevator](https://www.curseforge.com/minecraft/mc-mods/openblocks-elevator) | Elevators |
+| [OpenModularTurrets](https://www.curseforge.com/minecraft/mc-mods/openmodularturrets) | Turrets |
+| [OptiFine](https://optifine.net/downloads) | Video Configs |
+| [PlusTiC](https://www.curseforge.com/minecraft/mc-mods/plustic) | Lasers and Katana |
+| [Primitive Mobs](https://www.curseforge.com/minecraft/mc-mods/primitive-mobs) | Extra Mobs |
+| [Quark](https://www.curseforge.com/minecraft/mc-mods/quark) | Tons of Stuff |
+| [Random Things](https://www.curseforge.com/minecraft/mc-mods/random-things) | Random Things |
+| [Reborn Core](https://www.curseforge.com/minecraft/mc-mods/reborncore) | Reborn Storage Dependency |
+| [Reborn Storage ](https://www.curseforge.com/minecraft/mc-mods/rebornstorage) | Autocrafting Storage |
+| [Redstone Arsenal](https://www.curseforge.com/minecraft/mc-mods/redstone-arsenal) | Redstone Weapons |
+| [Redstone Flux](https://www.curseforge.com/minecraft/mc-mods/redstone-flux) | Power |
+| [Refined Storage](https://www.curseforge.com/minecraft/mc-mods/refined-storage) | Inventory Sotrage |
+| [Refined Storage Addons](https://www.curseforge.com/minecraft/mc-mods/refined-storage-addons) | Refined Storage Addons |
+| [RFTools](https://www.curseforge.com/minecraft/mc-mods/rftools) | Redstone Tools |
+| [RFTools Dimensions](https://www.curseforge.com/minecraft/mc-mods/rftools-dimensions) | Dimensions in RF Tools |
+| [Roguelike Dungeons](https://www.curseforge.com/minecraft/mc-mods/roguelike-dungeons) | Dungeons |
+| [Shadowfacts' Forgelin](https://www.curseforge.com/minecraft/mc-mods/shadowfacts-forgelin) | Ender Ore Dependency |
+| [Simply Jetpacks 2](https://www.curseforge.com/minecraft/mc-mods/simply-jetpacks-2) | Jetpacks |
+| [Solar Flux Reborn](https://www.curseforge.com/minecraft/mc-mods/solar-flux-reborn) | Solar Pannels |
+| [Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers) | Storage Drawers |
+| [Super Sound Muffler](https://www.curseforge.com/minecraft/mc-mods/super-sound-muffler) | Sound Muffler |
+| [Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib) | Industrial Foregoing Dependency |
+| [Thaumcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft) | Magic Mod |
+| [Thaumic Inventory Scanning ](https://www.curseforge.com/minecraft/mc-mods/thaumcraft-inventory-scanning) | Thaumcraft Addon |
+| [Thaumic JEI](https://www.curseforge.com/minecraft/mc-mods/thaumic-jei) | Thaumic JEI |
+| [The Lost Cities](https://www.curseforge.com/minecraft/mc-mods/the-lost-cities) | Buildings |
+| [The One Probe](https://www.curseforge.com/minecraft/mc-mods/the-one-probe) | Looking at HUD |
+| [Thermal Cultivation](https://www.curseforge.com/minecraft/mc-mods/thermal-cultivation) | Thermal Cultivation |
+| [Thermal Dynamics](https://www.curseforge.com/minecraft/mc-mods/thermal-dynamics) | Thermal Dynamics |
+| [Thermal Expansion](https://www.curseforge.com/minecraft/mc-mods/thermalexpansion) | Thermal Expansion |
+| [Thermal Foundation](https://www.curseforge.com/minecraft/mc-mods/thermal-foundation) | Thermal Foundation |
+| [Thermal Innovation](https://www.curseforge.com/minecraft/mc-mods/thermal-innovation) | Thermal Innovation |
+| [Tinkers Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) | Tinkers Construct |
+| [Tinkers' Tool Leveling](https://www.curseforge.com/minecraft/mc-mods/tinkers-tool-leveling) | Tinkers' Tool Leveling |
+| [TOP Addons](https://www.curseforge.com/minecraft/mc-mods/top-addons) | One Probe Addons |
+| [ToroHealth Damage Indicators](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) | Damage Indicators |
+| [Veining](https://www.curseforge.com/minecraft/mc-mods/veining) | Veining Enchant |
+| [XNet](https://www.curseforge.com/minecraft/mc-mods/xnet) | XNet |
+| [Yoyos](https://www.curseforge.com/minecraft/mc-mods/yoyos) | Yoyos |
+| [Zombie Awareness](https://www.curseforge.com/minecraft/mc-mods/zombie-awareness) | Zombie Awareness |
 
 ---
