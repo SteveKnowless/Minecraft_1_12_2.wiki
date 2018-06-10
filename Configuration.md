@@ -16,11 +16,11 @@
 ---	
 
 Server Commands
-/scoreboard objectives add Deaths deathCount
-/scoreboard objectives setdisplay sidebar Deaths
-/scoreboard players reset Deaths
-/scoreboard players reset *
-/scoreboard objectives add KillCount totalKillCount
-/scoreboard objectives setdisplay sidebar KillCount
+* /scoreboard objectives add Deaths deathCount
+* /scoreboard objectives setdisplay sidebar Deaths
+* /scoreboard players reset Deaths
+* /scoreboard players reset *
+* /scoreboard objectives add KillCount totalKillCount
+* /scoreboard objectives setdisplay sidebar KillCount
 
 	
