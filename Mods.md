@@ -30,13 +30,18 @@
 | [CraftStudio API](https://www.curseforge.com/minecraft/mc-mods/craftstudio-api) | Animania Dependency |
 | [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker) | Change Recipes |
 | [Draconic Evolution](https://www.curseforge.com/minecraft/mc-mods/draconic-evolution) | End Game Items |
+| [Ender IO](https://www.curseforge.com/minecraft/mc-mods/ender-io) | Ender IO |
 | [Ender Ore](https://www.curseforge.com/minecraft/mc-mods/ender-ore) | Ore for Ender Pearls |
+| [Ender Storage 1.8.+](https://www.curseforge.com/minecraft/mc-mods/ender-storage-1-8) | Ender Storage |
+| [EnderCore](https://www.curseforge.com/minecraft/mc-mods/endercore) | Ender IO Dependency |
+| [Flux Networks](https://www.curseforge.com/minecraft/mc-mods/flux-networks) | Wireless Flux |
 | [GraveStone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) | Gravestone |
 | [Hammer Core](https://www.curseforge.com/minecraft/mc-mods/hammer-core) | Solar Flux Rebor Dependency |
 | [Hats](https://www.curseforge.com/minecraft/mc-mods/hats) | Hats |
 | [iChunUtil](https://www.curseforge.com/minecraft/mc-mods/ichunutil) | Hats Dependency |
 | [Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing) | Machines |
 | [InGame Info XML](https://www.curseforge.com/minecraft/mc-mods/ingame-info-xml) | Info In Game |
+| [InstantUnify](https://www.curseforge.com/minecraft/mc-mods/instantunify) | InstantUnify |
 | [Integration Foregoing](https://www.curseforge.com/minecraft/mc-mods/integration-foregoing) | Industrial Foregoing Addon |
 | [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks) | Inventory Tweaks |
 | [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) | Mini Map |
@@ -79,6 +84,7 @@
 | [Shadowfacts' Forgelin](https://www.curseforge.com/minecraft/mc-mods/shadowfacts-forgelin) | Ender Ore Dependency |
 | [Simply Jetpacks 2](https://www.curseforge.com/minecraft/mc-mods/simply-jetpacks-2) | Jetpacks |
 | [Solar Flux Reborn](https://www.curseforge.com/minecraft/mc-mods/solar-flux-reborn) | Solar Pannels |
+| [Sonar Core](https://www.curseforge.com/minecraft/mc-mods/sonar-core) | Flux Networks Dependency |
 | [Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers) | Storage Drawers |
 | [Super Sound Muffler](https://www.curseforge.com/minecraft/mc-mods/super-sound-muffler) | Sound Muffler |
 | [Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib) | Industrial Foregoing Dependency |
@@ -96,9 +102,13 @@
 | [Tinkers' Tool Leveling](https://www.curseforge.com/minecraft/mc-mods/tinkers-tool-leveling) | Tinkers' Tool Leveling |
 | [TOP Addons](https://www.curseforge.com/minecraft/mc-mods/top-addons) | One Probe Addons |
 | [ToroHealth Damage Indicators](https://www.curseforge.com/minecraft/mc-mods/torohealth-damage-indicators) | Damage Indicators |
+| [Tree Chopper](https://www.curseforge.com/minecraft/mc-mods/tree-chopper) | Tree Chopper |
+| [UniDict](https://www.curseforge.com/minecraft/mc-mods/unidict) | UniDict |
 | [Veining](https://www.curseforge.com/minecraft/mc-mods/veining) | Veining Enchant |
+| [WanionLib](https://www.curseforge.com/minecraft/mc-mods/wanionlib) | UniDict Dependency |
 | [XNet](https://www.curseforge.com/minecraft/mc-mods/xnet) | XNet |
 | [Yoyos](https://www.curseforge.com/minecraft/mc-mods/yoyos) | Yoyos |
 | [Zombie Awareness](https://www.curseforge.com/minecraft/mc-mods/zombie-awareness) | Zombie Awareness |
+
 
 ---
