@@ -13,8 +13,9 @@
 		Port:25565
         Lostcities general.cfg
 		deafaultProfile=chisel
+---	
 
-        Server Commands
+Server Commands
 /scoreboard objectives add Deaths deathCount
 /scoreboard objectives setdisplay sidebar Deaths
 /scoreboard players reset Deaths
@@ -22,6 +23,4 @@
 /scoreboard objectives add KillCount totalKillCount
 /scoreboard objectives setdisplay sidebar KillCount
 
----		
-
-Corpsecomplex [corpsecomplex.cfg](../tree/master/config/corpsecomplex.cfg)
+	
