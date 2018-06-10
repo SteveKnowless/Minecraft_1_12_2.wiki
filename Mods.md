@@ -37,8 +37,6 @@
 | [Flux Networks](https://www.curseforge.com/minecraft/mc-mods/flux-networks) | Wireless Flux |
 | [GraveStone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod) | Gravestone |
 | [Hammer Core](https://www.curseforge.com/minecraft/mc-mods/hammer-core) | Solar Flux Rebor Dependency |
-| [Hats](https://www.curseforge.com/minecraft/mc-mods/hats) | Hats |
-| [iChunUtil](https://www.curseforge.com/minecraft/mc-mods/ichunutil) | Hats Dependency |
 | [Industrial Foregoing](https://www.curseforge.com/minecraft/mc-mods/industrial-foregoing) | Machines |
 | [InGame Info XML](https://www.curseforge.com/minecraft/mc-mods/ingame-info-xml) | Info In Game |
 | [InstantUnify](https://www.curseforge.com/minecraft/mc-mods/instantunify) | InstantUnify |
