@@ -13,7 +13,6 @@
 | [Better Builder's Wands](https://www.curseforge.com/minecraft/mc-mods/better-builders-wands) | Build faster |
 | [BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft) | Storage and Organization |
 | [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) | Lots of Biomes |
-| [Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon) | Invasion Events |
 | [Brandon's Core](https://www.curseforge.com/minecraft/mc-mods/brandons-core) | Draconic Evolution Dependency |
 | [Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon) | Storage Drawers Dependency |
 | [Chest Transporter](https://www.curseforge.com/minecraft/mc-mods/chest-transporter) | Moves Chests and Spawners |
