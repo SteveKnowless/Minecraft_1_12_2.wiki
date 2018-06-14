@@ -13,6 +13,7 @@
 | [Better Builder's Wands](https://www.curseforge.com/minecraft/mc-mods/better-builders-wands) | Build faster |
 | [BiblioCraft](https://www.curseforge.com/minecraft/mc-mods/bibliocraft) | Storage and Organization |
 | [Biomes O' Plenty](https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty) | Lots of Biomes |
+| [Bloodmoon](https://www.curseforge.com/minecraft/mc-mods/bloodmoon) | Invasion Events |
 | [Brandon's Core](https://www.curseforge.com/minecraft/mc-mods/brandons-core) | Draconic Evolution Dependency |
 | [Chameleon](https://www.curseforge.com/minecraft/mc-mods/chameleon) | Storage Drawers Dependency |
 | [Chest Transporter](https://www.curseforge.com/minecraft/mc-mods/chest-transporter) | Moves Chests and Spawners |
@@ -42,6 +43,7 @@
 | [InstantUnify](https://www.curseforge.com/minecraft/mc-mods/instantunify) | InstantUnify |
 | [Integration Foregoing](https://www.curseforge.com/minecraft/mc-mods/integration-foregoing) | Industrial Foregoing Addon |
 | [Inventory Tweaks](https://www.curseforge.com/minecraft/mc-mods/inventory-tweaks) | Inventory Tweaks |
+| [Iron Chests](https://www.curseforge.com/minecraft/mc-mods/iron-chests) | Bigger Chests |
 | [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap) | Mini Map |
 | [Just Enough Buttons](https://www.curseforge.com/minecraft/mc-mods/just-enough-buttons) | JEI Buttons |
 | [Just Enough Items (JEI)](https://www.curseforge.com/minecraft/mc-mods/jei) | Recipe Viewer |
