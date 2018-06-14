@@ -89,6 +89,7 @@
 | [Super Sound Muffler](https://www.curseforge.com/minecraft/mc-mods/super-sound-muffler) | Sound Muffler |
 | [Tesla Core Lib](https://www.curseforge.com/minecraft/mc-mods/tesla-core-lib) | Industrial Foregoing Dependency |
 | [Thaumcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft) | Magic Mod |
+| [Thaumcraft 6 Aspects for JEI](https://www.curseforge.com/minecraft/mc-mods/thaumcraft-6-aspects-for-jei) | JEI Thaumcraft Addon |
 | [Thaumic Inventory Scanning ](https://www.curseforge.com/minecraft/mc-mods/thaumcraft-inventory-scanning) | Thaumcraft Addon |
 | [Thaumic JEI](https://www.curseforge.com/minecraft/mc-mods/thaumic-jei) | Thaumic JEI |
 | [The Lost Cities](https://www.curseforge.com/minecraft/mc-mods/the-lost-cities) | Buildings |
