@@ -13,6 +13,8 @@
 		Port:25565
         Lostcities general.cfg
 		deafaultProfile=chisel
+
+recipes.addShaped(<cfm:fire_pit_on>, [[null, <minecraft:flint_and_steel>, null], [<ore:slabWood>, <ore:slabWood>, <ore:slabWood>]]);
 ---	
 
 Server Commands
